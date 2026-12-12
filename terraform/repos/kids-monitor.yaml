@@ -1,4 +1,0 @@
-visibility: public
-description: "Grafana Cloud dashboards for the kids' network activity"
-aws_account: "075673041815"
-profile: terraform-workload
