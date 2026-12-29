@@ -1,9 +1,3 @@
 visibility: public
-description: "Email infrastructure with DMARC collection and DNS management"
-aws_account: "075673041815"
-profile: terraform-workload
-secrets:
-  - name: CLOUDFLARE_ACCOUNT_ID
-    value_ref: cloudflare_account_id
-  - name: CLOUDFLARE_API_TOKEN
-    value_ref: tf_cloudflare.api_token_mta_sts
+description: "Decommissioned - mdekort.nl email is managed by tf-email"
+settings_enabled: false
