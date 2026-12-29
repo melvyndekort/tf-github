@@ -3,3 +3,8 @@ description: "Family email platform: SES receiving/sending, S3, SNS/SQS, deliver
 aws_account: "103975473091"
 profile: terraform-workload
 aws_plan_kms_target: tf-email
+secrets:
+  - name: CLOUDFLARE_ACCOUNT_ID
+    value_ref: cloudflare_account_id
+  - name: CLOUDFLARE_API_TOKEN
+    value_ref: tf_cloudflare.api_token_mta_sts
