@@ -2,7 +2,6 @@ visibility: public
 description: "Email infrastructure with DMARC collection and DNS management"
 aws_account: "075673041815"
 profile: terraform-workload
-aws_plan_kms_target: email-infra
 secrets:
   - name: CLOUDFLARE_ACCOUNT_ID
     value_ref: cloudflare_account_id
