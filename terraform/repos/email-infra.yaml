@@ -1,3 +1,4 @@
 visibility: public
 description: "Decommissioned - mdekort.nl email is managed by tf-email"
 settings_enabled: false
+archived: true
